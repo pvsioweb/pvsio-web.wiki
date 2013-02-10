@@ -3,7 +3,7 @@ PVSio-web extends the simulation component of the PVS proof system with function
 An illustration of the capabilities of PVSio-web is presented in
 ["PVSio-web: a tool for rapid prototyping device user interfaces in PVS"](http://www.eecs.qmul.ac.uk/~masci/works/drafts/CAV2013-draft.pdf)
 
-An advanced demo based on PVSio-web is in the demo folder. To access the demo, start pvsio-web (from a shell with sudo pvsio-web), and enter the following address in a browser window http://localhost:8081/demos/GPCA-UI-DEMO.html. The demo is a high-fidelity web-based prototype of part of the functionalities of a medical device user interface. An illustration of the prototype developed in the demo is presented in 
+An advanced demo based on PVSio-web is in the demo folder. To access the demo, start pvsio-web (from a shell with _sudo pvsio-web_), and enter the following address in a browser window: _http://localhost:8081/demos/GPCA-UI-DEMO.html_. The demo is a high-fidelity web-based prototype of a medical device user interface. An illustration of the prototype developed in the demo is presented in 
 ["Assurance-based development of the Generic Infusion Pump user interface prototype"](http://www.eecs.qmul.ac.uk/~masci/works/drafts/NASAFM2013-draft.pdf)
 
 Useful links:
