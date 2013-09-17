@@ -1,7 +1,7 @@
 PVSio-web extends the simulation component of the PVS proof system with functionalities for rapid prototyping device user interfaces. The tool presents itself as a classic image-editing environment with functionalities such as area selection and hyperlink creation, thus reducing the barriers that prevent non-experts in formal methods from using PVS. Designers load a picture of the layout of the device user interface under development, specify interactive areas over the layout, and link them to a PVS specification. They can then explore the behaviour of the formal user interface specification through point-and-click interactions. The architecture of the tool is general, and can be used as the basis for extending other verification tools. Our ultimate aim is to promote and facilitate the use of formal verification tools when developing device user interfaces.
 
 An illustration of the capabilities of PVSio-web is presented in
-["PVSio-web: a tool for rapid prototyping device user interfaces in PVS"](http://www.eecs.qmul.ac.uk/~masci/works/drafts/CAV2013-draft.pdf)
+["PVSio-web: a tool for rapid prototyping device user interfaces in PVS"](http://www.eecs.qmul.ac.uk/~masci/works/fmis2013_PVSio-web.pdf)
 
 An advanced demo based on PVSio-web is in the demo folder. To access the demo, start pvsio-web (from a shell with _sudo pvsio-web_), and enter the following address in a browser window: _http://localhost:8081/demos/GPCA-UI-DEMO.html_. The demo is a high-fidelity web-based prototype of a medical device user interface. An illustration of the prototype developed in the demo is presented in 
 ["Assurance-based development of the Generic Infusion Pump user interface prototype"](http://www.eecs.qmul.ac.uk/~masci/works/drafts/NASAFM2013-draft.pdf)
