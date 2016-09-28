@@ -4,7 +4,7 @@ PVSio-web is a new graphical tool for prototyping and analysis of user interface
 Example realistic simulations created with PVSio-web can be watched in this YouTube video: https://www.youtube.com/watch?v=T0QmUe0bwL8
 
 ## Live Demos
-Live demos of realistic medical devices are executed on a free Amazon EC2 cloud server. Links to these live demos can be found at [www.pvsioweb.org](http://www.pvsioweb.org/)
+Live demos of realistic medical devices are executed on a free Heroku cloud server. Links to these live demos can be found at [www.pvsioweb.org](http://www.pvsioweb.org/)
 
 ## Publications
 ### Tool papers
